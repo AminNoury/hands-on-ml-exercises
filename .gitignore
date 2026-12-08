@@ -1,0 +1,97 @@
+# ===============================================================
+# .gitignore - Machine Learning exercises (Python)
+# ===============================================================
+
+# ---------- Virtual environments ----------
+.venv/
+venv/
+env/
+ENV/
+.python-version
+.conda/
+
+# ---------- Python cache / build ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# ---------- Jupyter / Colab ----------
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+profile_default/
+ipython_config.py
+
+# ---------- Datasets & downloaded data ----------
+# (MNIST etc. are downloaded automatically by scikit-learn - no need to commit)
+scikit_learn_data/
+data/
+datasets/
+*.arff
+*.arff.gz
+*.npz
+*.npy
+*.h5
+*.hdf5
+*.parquet
+*.feather
+
+# ---------- Trained models / checkpoints ----------
+*.pkl
+*.pickle
+*.joblib
+*.ckpt
+*.pt
+*.pth
+*.keras
+checkpoints/
+models/
+
+# ---------- Generated figures ----------
+# Figures are kept by default so results show up on GitHub.
+# Uncomment the next line if you do NOT want to commit them:
+*.png
+
+# ---------- Testing / type checking / linting ----------
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.pyright/
+.ruff_cache/
+.tox/
+.nox/
+
+# ---------- Logs & temp files ----------
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# ---------- Secrets / environment variables ----------
+.env
+.env.*
+!.env.example
+
+# ---------- Editors / IDEs ----------
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ---------- Operating system files ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+.directory
+.Trash-*
